@@ -159,7 +159,7 @@ if df is not None:
                 frasy_export.loc[i, 'REISENDECLASS2[4]'] = frasy_export.loc[i, 'EINCLASS2[4]'] - frasy_export.loc[i, 'AUSCLASS2[4]'] + frasy_export.loc[i-1, 'REISENDECLASS2[4]']
             else:
                 # Andernfalls berechne die Besetzung mit den aktuellen Werten
-                frasy_export.loc[i, 'REISENDECLASS2[4]'] = frasy_export.loc[i, 'EINCLASS2[4]'] - frasy_export.loc[i, 'AUSCLASS2[4]'] + frasy_export.loc[i, 'REISENDECLASS2[4]']
+                frasy_export.loc[i, 'REISENDECLASS2[4]'] = frasy_export.loc[i, 'EINCLASS2[4]'] - frasy_export.loc[i, 'AUSCLASS2[4]']
             
             # Bei Endpunkt des Zuges die Besetzung immer auf 0 setzen
             if frasy_export.loc[i, 'ANABCODE[1]'] == 2:
